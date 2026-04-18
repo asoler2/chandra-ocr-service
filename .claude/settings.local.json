@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(firecrawl search:*)",
+      "Bash(firecrawl scrape:*)",
+      "Bash(docker:*)"
+    ]
+  }
+}

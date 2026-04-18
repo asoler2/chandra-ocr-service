@@ -1,0 +1,25 @@
+services:
+  ocr-service:
+    build: .
+    container_name: chandra-ocr-service
+    ports:
+      - "8004:8004"
+    environment:
+      - MODEL_ID=datalab-to/chandra-ocr-2
+      - HF_TOKEN=${HF_TOKEN}
+      - TRANSFORMERS_OFFLINE=1
+      - HF_DATASETS_OFFLINE=1
+      - HF_HUB_OFFLINE=1
+    volumes:
+      - /home/grisctan:/home/grisctan
+      - /mnt/crucial:/mnt/crucial
+    shm_size: '16gb'
+    entrypoint: ["python", "main.py"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

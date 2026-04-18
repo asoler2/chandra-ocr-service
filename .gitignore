@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+HF_TOKEN.txt
+.env
+data/
+test/pdf/Diversifying-Alternatives/
+test/pdf/Diversifying-Alternatives.md
+test/pdf/Diversifying-Alternatives_images/
+.DS_Store

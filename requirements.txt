@@ -1,0 +1,10 @@
+chandra-ocr==0.2.0
+fastapi
+uvicorn
+python-multipart
+pydantic
+tqdm
+einops
+tiktoken
+sentencepiece
+protobuf
